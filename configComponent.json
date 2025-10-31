@@ -1,0 +1,7 @@
+{
+    "name" : "Tabcomponent.js",
+    "pathComponent" : "./public/js/com/",
+    "pathCss" : "./public/js/css/",
+    "pathHTML" : "./public/html/",
+    "xTab" : "Tabcomponent.js"
+}
